@@ -42,6 +42,14 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 .footer-link{color:rgba(148,163,184,1);transition:color .2s ease}
 .footer-link:hover{color:#FF6B2B}
 
+/* accent color utilities */
+.bg-accent{background-color:#FF6B2B !important}
+.bg-accent\/10{background-color:rgba(255,107,43,.1) !important}
+.bg-accent\/20{background-color:rgba(255,107,43,.2) !important}
+.hover\:bg-accent-light:hover{background-color:#FF8F5C !important}
+.text-accent{color:#FF6B2B !important}
+.border-accent{border-color:#FF6B2B !important}
+
 /* skill tag */
 .stag{transition:border-color .18s}
 
